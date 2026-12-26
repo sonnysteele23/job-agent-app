@@ -1,26 +1,36 @@
 {
-  "scrapedAt": "2026-12-25T19:14:40.612Z",
-  "count": 1,
+  "scrapedAt": "2026-12-26T17:57:20.978Z",
+  "count": 2,
   "jobs": [
     {
-      "id": "gh-brex-8999765002",
-      "title": "Senior Product Marketing Manager",
-      "company": "Brex",
-      "location": "San Francisco, California, United States",
-      "url": "https://www.brex.com/careers/8999765002?gh_jid=8999765002",
-      "postedAt": "2026-12-24T15:01:47-05:00",
+      "id": "gh-anthropic-5519906008",
+      "title": "Commercial Counsel, Japan",
+      "company": "Anthropic",
+      "location": "Tokyo, Japan",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519906008",
+      "postedAt": "2026-12-26T12:04:03-05:00",
       "source": "greenhouse",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;Why join us&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world&#39;s best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek.&lt;/p&gt; &lt;p&gt;Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We’re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;Marketing at Brex&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;The Marketing team tells the Brex story, determines messaging and positioning, and translates our products and features into tangible customer benefits. Our marketers are responsible for acquiring and growing customers and have a deep understanding of both the business and our customers. We’re a highly cross-functional team and partner most closely with the Product, Sales, and Design teams to show our prospects and customers how we can help them reach their full potential.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;What you’ll do&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;As a Senior Product Marketing Manager, you&#39;ll own the story for Brex Embedded, focusing on how we partner with best-in-class platforms to put Brex cards, payments, and AI inside the procurement, travel, and finance software customers already use. You&#39;ll define our sales and marketing narrative, launch new integrated products, lead PMM efforts for events, and train our sales teams to sell and win deals.&lt;/p&gt; &lt;p&gt;You&#39;re a maker who shapes the strategy and builds the work: pitch decks, landing pages, case studies, training materials, talk tracks, and battlecards. Buyers want best-in-class tools without a fragmented stack, and our reps need a clear way to show how Brex and our partners work together. You&#39;re the one who concepts and makes the work that wins deals.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Where you’ll work&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;This role will be based in our San Francisco, CA office. We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home. We currently require three days per week in office - Monday, Wednesday and Thursday",
-      "salary": {
-        "min": 165884,
-        "max": 207355,
-        "display": "$166k–$207k"
-      },
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic is seeking an exceptional Commercial Counsel to join our growing Commercial Legal team, employed by Anthropic Japan and based in Tokyo. You&#39;ll serve as a strategic partner to our Japan sales team and support our sales teams across APAC, advising on and supporting complex negotiations and commercial deals in Japanese and English with companies and organisations of all sizes, from startups to large enterprises. You&#39;ll guide sophisticated technology transactions across diverse industries while advising on the legal and regulatory considerations unique to responsible AI deployment in Japan.&lt;/p&gt; &lt;p&gt;You&#39;ll work closely with our commercial counsel in Singapore and support deals across the wider region. You&#39;ll help establish Anthropic&#39;s legal foundation in Japan, designing the processes, playbooks and frameworks that scale with us.&lt;/p&gt; &lt;h2&gt;&lt;strong&gt;Key responsibilities&lt;/strong&gt;&lt;/h2&gt; &lt;ul&gt; &lt;li&gt;Serve as a key strategic advisor to sales leadership in Japan on complex commercial deals and contractual matters, from small and medium enterprises to large enterprise clients&lt;/li&gt; &lt;li&gt;Advise the sales team and support negotiations of sophisticated agreements with Japanese companies and organisations, in Japanese and English, across multiple industries and market segments&lt;/li&gt; &lt;li&gt;Act as the first point of contact for Japanese-language legal questions from our sales teams and customers, including contract, privacy and procurement queries&lt;/li&gt; &lt;li&gt;Advise on and support negotiations of agreements with resellers and other partners in Japan&lt;/li&gt; &lt;li&gt;Navigate Japanese regulatory requirements and contracting practice, including the Act on the Protection of Personal Information (APPI) and sector-specific rules such as those in financial services&lt;/li&gt; &lt;li&gt;Support English-language deals and legal questions across other APAC markets as needed&lt;/li&gt; &lt;li&gt;Adapt and implement scalable contract frameworks, playbooks and processes for the Japanese market&lt;/li&gt; &lt;li&gt;Identify, analyse and proactively manage complex legal and regulatory risks while maintaining deal velocity in our rapidly evolving AI landscape&lt;/li&gt; &lt;li&gt;Anticipate emerging legal developments affecting AI technologies in Japan and provide strategic guidance to cross-functional leadership&lt;/li&gt; &lt;li&gt;Foster relatio",
+      "salary": null,
       "tags": [
-        "Senior",
+        "AI/ML",
+        "Fintech"
+      ]
+    },
+    {
+      "id": "gh-anthropic-5516474008",
+      "title": "Legal Program Manager, AI Model Development",
+      "company": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5516474008",
+      "postedAt": "2026-12-26T10:59:09-05:00",
+      "source": "greenhouse",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic&#39;s Research Legal team advises the researchers who build and study our AI models. As Legal Program Manager, AI Model Development, you&#39;ll run the legal side of our model launches day to day. You&#39;ll know what has to happen before each launch, who owns it, what is blocked, and what is due next. You&#39;ll also make sure our regulatory filings go out on time and that all legal teams within Anthropic are informed and up-to-date about the latest model plans.&lt;/p&gt; &lt;p&gt;Between and alongside launches, you&#39;ll manage intake and deadlines for the team&#39;s other work, including data sourcing, privacy reviews, and external research partnerships. You&#39;ll work closely with lawyers, AI researchers, and product, policy, and safety teams, and an important part of the role is ensuring the right people are involved on a given issue or project.&lt;/p&gt; &lt;p&gt;The ideal candidate has run complex programs in a technical and/or regulated environment, follows through on details, and can get busy people to act without needing authority over them. You don&#39;t need to be a lawyer. You do need to learn quickly how models are developed and released, and to recognize when a question needs legal advice.&lt;/p&gt; &lt;h2&gt;&lt;strong&gt;Key responsibilities&lt;/strong&gt;&lt;/h2&gt; &lt;ul&gt; &lt;li&gt;Run the legal workplan for each model launch, including timelines, owners, dependencies, and blockers, and keep it current as launch dates and plans change.&lt;/li&gt; &lt;li&gt;Follow up on open action items across Legal and partner teams, and escalate early when a deadline or launch is at risk.&lt;/li&gt; &lt;li&gt;Write clear updates during launches so that the legal team and its partners know the current status, what has changed, and what they need to do.&lt;/li&gt; &lt;li&gt;Manage the calendar and process for regulatory filings and launch documentation, including EU AI Act notifications, model documentation, and training data summaries. This includes collecting information from technical teams, coordinating legal review and sign-off, and keeping accurate records of what was submitted.&lt;/li&gt; &lt;li&gt;Manage intake for Research Legal, including data sourcing requests, privacy reviews, and external research partnerships. Route requests to the right lawyer, track deadlines, and keep requesters informed.&lt;/li&gt; &lt;li&gt;Build and improve the checklists, templates, trackers, and guidance that make l",
+      "salary": null,
+      "tags": [
         "Manager",
         "AI/ML",
-        "Marketing"
+        "Product"
       ]
     }
   ]
