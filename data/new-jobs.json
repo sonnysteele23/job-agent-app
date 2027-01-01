@@ -1,55 +1,5 @@
 {
-  "scrapedAt": "2026-12-31T20:27:42.750Z",
-  "count": 3,
-  "jobs": [
-    {
-      "id": "gh-anthropic-5514304008",
-      "title": "SOX Lead, Technical Accounting",
-      "company": "Anthropic",
-      "location": "San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514304008",
-      "postedAt": "2026-12-31T15:08:36-05:00",
-      "source": "greenhouse",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;We&#39;re hiring a SOX Lead in Technical Accounting &amp;amp; Financial Reporting to make sure that our controls are carried out, documented and delivered on time. You&#39;ll work with control owners across equity, SEC reporting, M&amp;amp;A, technical accounting and financial reporting, and with Internal Audit and our external auditors. You&#39;ll also use Claude to take manual work out of the program, within what the controls allow.&lt;/p&gt; &lt;h2&gt;&lt;strong&gt;Responsibilities&lt;/strong&gt;&lt;/h2&gt; &lt;ul&gt; &lt;li&gt; &lt;p&gt;Own the plan for the team&#39;s SOX controls: owners, dates, status and what&#39;s at risk, in one place that leaders can read at any time&lt;/p&gt; &lt;/li&gt; &lt;li&gt; &lt;p&gt;Work with control owners to write and refresh flowcharts, process documentation, risk and control matrices and control documentation&lt;/p&gt; &lt;/li&gt; &lt;li&gt; &lt;p&gt;Review control evidence for completeness and quality before it goes to auditors, including support for management review controls and the reports and data they rely on&lt;/p&gt; &lt;/li&gt; &lt;li&gt; &lt;p&gt;Get completed, reviewed control documentation to internal and external auditors by the dates agreed, and support walkthroughs and evidence requests&lt;/p&gt; &lt;/li&gt; &lt;li&gt; &lt;p&gt;Drive gaps and deficiencies to closure, down to root cause, in time for the fix to be tested and remediation plans&lt;/p&gt; &lt;/li&gt; &lt;li&gt; &lt;p&gt;Assess new transactions, processes and systems for SOX impact before they go live, so the right controls exist from the start&lt;/p&gt; &lt;/li&gt; &lt;li&gt; &lt;p&gt;Train control owners and performers on performance and execution best practices aligned with the Internal Audit Team&lt;/p&gt; &lt;/li&gt; &lt;li&gt; &lt;p&gt;Report status, risks and remediation to the head of the team and to Internal Audit, and remove manual steps and controls that don&#39;t address a real risk&lt;/p&gt; &lt;/li&gt; &lt;/ul&gt; &lt;h2&gt;&lt;strong&gt;Minimum qualifications&lt;/strong&gt;&lt;/h2&gt; &lt;ul&gt; &lt;li&gt; &lt;p&gt;Are well versed in business process controls over financial reporting and US GAAP well enough to challenge a control&#39;s design with its owner&lt;/p&gt; &lt;/li&gt; &lt;li&gt; &lt;p&gt;Have a deep understanding of SOX fundamentals including: COSO framework, risk assessment, IT control fundamentals&amp;nbsp;&lt;/p&gt; &lt;/li&gt; &lt;li&gt; &lt;p&gt;Have run a multi-owner program ",
-      "salary": null,
-      "tags": [
-        "Lead",
-        "AI/ML",
-        "Sales",
-        "Fintech"
-      ]
-    },
-    {
-      "id": "gh-databricks-9004186002",
-      "title": "Manager - FDE (Forward Deployed Engineering)",
-      "company": "Databricks",
-      "location": "Remote - India",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=9004186002",
-      "postedAt": "2026-12-30T21:54:37-05:00",
-      "source": "greenhouse",
-      "description": "&lt;p&gt;CSQ427R331&lt;/p&gt; &lt;h2&gt;About the Team&lt;/h2&gt; &lt;p&gt;Databricks&#39; Forward Deployed Engineering (FDE) organization is a highly specialized, customer-facing engineering team. We work with our most strategic customers to design, build, and productionize first-of-their-kind data and AI solutions. We deliver impactful business solutions built on the Databricks Data Intelligence Platform while enabling our team to push their curiosity across the latest trends in AI, data engineering, and enterprise application architecture.&lt;/p&gt; &lt;h2&gt;Role Description&lt;/h2&gt; &lt;p&gt;As a &lt;strong&gt;Manager&lt;/strong&gt;,&lt;strong&gt;&amp;nbsp;Forward Deployed Engineering&lt;/strong&gt;, you will hire, develop, and lead a team of Forward Deployed Engineers who build production-grade solutions for our most strategic customers. You will set the technical bar for your team, participate in architecture and design decisions as a hands-on engineering leader, and ensure your team delivers transformational outcomes on the Databricks platform.&lt;/p&gt; &lt;p&gt;&amp;nbsp;&lt;/p&gt; &lt;p&gt;This role sits at the intersection of engineering leadership, customer delivery, and talent development. You will be responsible for building a team of exceptional software engineers who thrive in customer-facing environments, driving delivery excellence across engagements, and partnering with cross-functional stakeholders to scale impact.&amp;nbsp;&lt;/p&gt; &lt;h2&gt;The Impact You Will Have&lt;/h2&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Build an Elite Team&lt;/strong&gt;: Hire and develop world-class Forward Deployed Engineers, applying the new FDE hiring bar — prioritizing grounded software engineering experience, top education, top company pedigree, standout builds, and entrepreneurial drive. Every candidate is assessed on five elements, with software engineering at the core.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Technical Leadership&lt;/strong&gt;: Participate in key architecture and design decisions as a hands-on engineering manager. Guide your team in delivering production-grade systems spanning data engineering, AI/GenAI applications, and custom software — ensuring solutions are secure, scalable, and aligned with customer needs and Databricks best practices.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Delivery Excellence&lt;/strong&gt;: Oversee end-to-end customer engagements — from scoping and architecture through build and deployment — ensuring projects are delivered to specification with exceptional quality and customer empathy. Act as the first point of escalation for customers and drive rapid resolution of technical and business issues.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Develop Builders&lt;/strong&gt;: Provide technical guidance, career development, and mentoring to team members. Foster an AI-first, builder-first culture where engineers own outcomes, ship production software, and continuously raise the bar.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Driv",
-      "salary": null,
-      "tags": [
-        "Manager",
-        "AI/ML",
-        "Engineering"
-      ]
-    },
-    {
-      "id": "gh-databricks-8980038002",
-      "title": "Revenue Operations Manager",
-      "company": "Databricks",
-      "location": "Bellevue, Washington; Mountain View, California; San Francisco, California; Seattle, Washington",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980038002",
-      "postedAt": "2026-12-31T14:12:52-05:00",
-      "source": "greenhouse",
-      "description": "&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;GAQ128R99&lt;/p&gt; &lt;p&gt;Databricks sells through every major cloud provider, including Microsoft Azure, AWS and Google Cloud, and these cloud and marketplace channels drive a large and growing share of our consumption revenue. Our single cloud approach has shifted to a cloud agnostic framework as customers are signing Universal Commitment contracts, which let them use one commitment across all clouds.&lt;/p&gt; &lt;p&gt;We&#39;re hiring a Revenue Operations Manager to oversee revenue operations for all of our cloud providers and fit these processes within our most recent cloud agnostic contractual framework, Universal Commitment. You will connect the daily work on each cloud (usage monitoring, contract mapping, true-ups and partner reporting) to an accurate, on-time month-end close inclusive of the Universal Commitment reconciliation. This role will maintain oversight of customer and subscription single-source-of-truth (SSOT) in our billing and rating software. Additionally, you will be responsible for ensuring day-to-day processes for individual clouds allow for accurate ledgers under the Universal Commitment contractual agreements.&amp;nbsp;&lt;/p&gt; &lt;p&gt;This is an ownership role, rather than a role that follows prescribed checklists. You will lead our Global Business Services (GBS) usage team in India to deliver accurate, on-time work against agreed SLAs. You will also partner with Commercialization, Engineering, Revenue Accounting, Deal Desk and Sales to find process bottlenecks and design scalable fixes.&lt;/p&gt; &lt;p data-renderer-start-pos=&quot;1846&quot;&gt;&amp;nbsp;&lt;/p&gt; &lt;p data-renderer-start-pos=&quot;2006&quot;&gt;&lt;strong data-renderer-mark=&quot;true&quot;&gt;The impact you will have: &lt;/strong&gt;&lt;/p&gt; &lt;h4&gt;&lt;strong&gt;Cloud operations and month-end close&lt;/strong&gt;&lt;/h4&gt; &lt;ul&gt; &lt;li&gt;Ownership of the accuracy and review of day-to-day outputs for each cloud, including flux analysis, zero-usage reviews, burst, contract aging and usage tie-outs. Ensure month-end close (MEC) tasks are completed and ready for sign off.&lt;/li&gt; &lt;li&gt;Oversee the Azure-specific close activities. These include reconciling Microsoft&#39;s monthly Royalty Report against estimated (RI and pay-as-you-go) pricing, royalty adjustments, floor pricing and account-level flux.&lt;/li&gt; &lt;li&gt;Act as the escalation point for close blockers across Revenue Accounting, Billing, GBS and Engineering.&lt;/li&gt; &lt;/ul&gt; &lt;h4&gt;&lt;strong&gt;Usage and Universal Commitment reconciliation&lt;/strong&gt;&lt;/h4&gt; &lt;ul&gt; &lt;li&gt;Own the monthly usage reconciliation for every cloud: billable usage against DBAR-rated usage, the revenue subledger, the partner&#39;s reports and the billing dashboards. Investigate pricing, usage and attribution variances, and explain the root causes to Revenue Accounting, account teams and Sales Compensation.&lt;/li&gt; &lt;l",
-      "salary": null,
-      "tags": [
-        "Manager",
-        "AI/ML",
-        "Operations"
-      ]
-    }
-  ]
+  "scrapedAt": "2027-01-01T20:43:54.915Z",
+  "count": 0,
+  "jobs": []
 }
